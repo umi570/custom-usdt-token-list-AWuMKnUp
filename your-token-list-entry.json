@@ -1,0 +1,15 @@
+{
+  "chainId": 101,
+  "address": "AWuMKnUp4dnkVjF9CTfxxDMtTytxn9CDxg5bWQfnWB9Z",
+  "symbol": "USDT",
+  "name": "USDT",
+  "decimals": 6,
+  "logoURI": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB/logo.svg",
+  "tags": [
+    "stablecoin"
+  ],
+  "extensions": {
+    "website": "https://tether.to",
+    "coingeckoId": "tether"
+  }
+}
